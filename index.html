@@ -505,9 +505,14 @@ window.PORTFOLIO_INTEREST_TITLES = [
 
 <!-- <div class="backtop-row backtop-light" data-app-block-stream-enter=""><a class="backtop-link" href="#home">↑ Back to top</a></div> -->
 
-<div class="footer-line" data-app-block-stream-enter=""><span>© <span id="ajv2-year">2026</span> Aathityan Jayarajan</span><span data-app-block-stream-enter="">Built with curiosity, caffeine &amp; engineering.</span><a data-app-block-stream-enter="" href="#home">Back to top ↑</a></div>
+<div class="footer-line" data-app-block-stream-enter=""><span>© <span id="year"></span> Aathityan Jayarajan. All rights reserved.</span><span data-app-block-stream-enter="">Built with curiosity, caffeine &amp; engineering.</span><a data-app-block-stream-enter="" href="#home">Back to top ↑</a></div>
 </div></section>
 </main>
+
+<script>
+  document.getElementById("year").textContent = new Date().getFullYear();
+</script>
+
 <div class="gallery-overlay" id="ajv2-gallery" role="presentation" hidden="" data-app-block-stream-enter="">
 <div class="gallery-dialog" role="dialog" aria-modal="true" aria-labelledby="ajv2-gallery-title" data-app-block-stream-enter="">
 <div class="gallery-heading"><div><small>PROJECT EXPLORER</small><h3 id="ajv2-gallery-title">Project Gallery</h3></div><button id="ajv2-close" class="gallery-close" aria-label="Close gallery" type="button" data-app-block-stream-enter="">×</button></div>
@@ -1191,7 +1196,7 @@ else if(!e.shiftKey&&document.activeElement===controls[controls.length-1]){e.pre
     hacku: "AI-Powered Note-Taking Hardware",
     audio: "Bluetooth Surround Sound System",
     alarm: "Smart Haptic Bedside Alarm",
-    robot: "Competitive Battle Robotics",
+    robot: "3D Printer restoration",
     iot: "ESP32 Sensor & IoT Projects",
     vehicle: "Autonomous Navigation Experiments",
     cmos: "CMOS Inverter Characterization"
