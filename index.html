@@ -648,14 +648,14 @@ const image=overlay.querySelector("#aj-v4-image");
 const msg=overlay.querySelector("#aj-v4-image-message");
 let currentProject=null,currentIndex=0,previousFocus=null,oldOverflow="";
 const titleLookup={
-airlume:"AirLume - Indoor Air Quality Monitor",
-hacku:"AI-Powered Note-Taking Hardware",
-audio:"Bluetooth Surround Sound System",
-alarm:"Smart Haptic Bedside Alarm",
-robot:"3D Printer restoration",
-iot:"ESP32 Sensor & IoT Projects",
-vehicle:"Autonomous Navigation Experiments",
-cmos:"CMOS Inverter Characterization"
+  airlume:"AirLume - Indoor Air Quality Monitor",
+  hacku:"AI-Powered Note-Taking Hardware",
+  audio:"Bluetooth Surround Sound System",
+  alarm:"Smart Haptic Bedside Alarm",
+  robot:"3D Printer restoration",
+  iot:"ESP32 Sensor & IoT Projects",
+  vehicle:"Autonomous Navigation Experiments",
+  cmos:"CMOS Inverter Characterization"
 };
 const captionLookup={
 hacku:["Prototype and hardware","Cloud AI integration","Web-based note sharing"],
@@ -1187,12 +1187,14 @@ else if(!e.shiftKey&&document.activeElement===controls[controls.length-1]){e.pre
   window.__portfolioResponsiveGallery = true;
 
   const projectTitles = {
+    airlume: "AirLume - Indoor Air Quality Monitor",
     hacku: "AI-Powered Note-Taking Hardware",
     audio: "Bluetooth Surround Sound System",
     alarm: "Smart Haptic Bedside Alarm",
     robot: "Competitive Battle Robotics",
     iot: "ESP32 Sensor & IoT Projects",
-    vehicle: "Autonomous Navigation Experiments"
+    vehicle: "Autonomous Navigation Experiments",
+    cmos: "CMOS Inverter Characterization"
   };
 
   // Always read the current image arrays.
